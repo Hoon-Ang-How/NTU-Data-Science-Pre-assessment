@@ -1,0 +1,14 @@
+def find_first_negative(lst):
+   i = 0
+   while i< len(lst):
+        if lst[i] < 0:
+            return lst[i]
+        i += 1
+   else:
+       return 'no negative'
+
+dataA = [3, 5, -1, 7, -2, 8]
+dataB = [2, 10, 7, 0]
+
+print(find_first_negative(dataA))
+print(find_first_negative(dataB))

@@ -1,0 +1,14 @@
+def update_dictionary(dct, key, value):
+    if key in dct:
+        print(dct)
+    dct[key] = value
+    return dct
+
+
+my_dict = {
+    'alice': 25,
+    'susan': 18}
+
+updated_dict = update_dictionary(my_dict,'alice', 26)
+
+print(updated_dict)

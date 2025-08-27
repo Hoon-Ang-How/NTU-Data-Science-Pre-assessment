@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Question1</title>
+      
+  </head>
+  
+  <body>
+    <p class="js-swapping"></p>
+    <p class="js-swap"></p>
+
+    
+    <script>
+     
+    function swap(x, y){
+     
+      if (typeof x != 'number' || typeof y != 'number' ){
+        return "-1";     
+      
+      } else {
+         [x, y] = [y, x];
+
+         return `x = ${x} y = ${y}`;        
+      }   
+    }  
+	
+    document.querySelector(".js-swapping").innerHTML = swap("apple",10);  
+
+    document.querySelector(".js-swap").innerHTML = swap(-9,17); 
+ 
+    </script>
+  </body>
+</html>
+
+
+
+
+

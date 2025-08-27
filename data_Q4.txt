@@ -1,0 +1,12 @@
+def string_reverse(s):
+    if type(s) != str:
+        print("unable to reverse input, can only reverse string!")
+        return
+
+    word = list(s)
+    word.reverse()
+    reverse_string = "".join(word)
+    print(reverse_string)
+
+string_reverse("Hello World")
+string_reverse("Python")

@@ -1,0 +1,13 @@
+def find_and_replace(lst, find_val, replace_val):
+    for i in range(len(lst)):
+        if lst[i] == find_val:
+            lst[i] = replace_val
+    return lst
+
+data = [1, 2, 3, 4, 2, 2]
+fruits = ["apple", "banana", "apple"]
+find_and_replace(data, 2, 5)
+print(data)
+
+find_and_replace(fruits,"apple","orange")
+print(fruits)
